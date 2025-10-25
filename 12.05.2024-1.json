@@ -1,0 +1,25 @@
+{
+    "name": "Erin Rose",
+    "age": 68,
+    "address": {
+        "street": "Stephens Manors",
+        "city": "Richardstad",
+        "state": "Rhode Island",
+        "zip": "12051"
+    },
+    "contact": {
+        "phone": "(524)400-9935",
+        "servicePhone": "800504641"
+    },
+    "birthday": "1957-07-04",
+    "ip": "197.15.246.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Only message president. Fear itself claim service. Matter history Democrat at generation election.",
+        "bio": "Lot last sense value. Food find floor until year mind. Generation game seem.\nColor sell something person between. Popular him tell model true across production full. Skin really just."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
