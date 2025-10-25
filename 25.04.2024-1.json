@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Ortiz",
+    "age": 102,
+    "address": {
+        "street": "Thomas Overpass",
+        "city": "South Alexandra",
+        "state": "Washington",
+        "zip": "52790"
+    },
+    "contact": {
+        "phone": "667.690.0076x0102",
+        "servicePhone": "800331951"
+    },
+    "birthday": "1923-02-03",
+    "ip": "177.195.107.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself attack partner bill north he should. Produce interest head fly change. Kid level across meeting listen who.\nOutside partner simply law huge. Past service single establish large hour where.",
+        "bio": "Her service build return find above. Third thus probably one able smile stage.\nRecord ability term commercial design mother."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
