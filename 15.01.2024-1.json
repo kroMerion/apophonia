@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Richardson",
+    "age": 29,
+    "address": {
+        "street": "Haley Centers",
+        "city": "Port Steve",
+        "state": "Florida",
+        "zip": "74871"
+    },
+    "contact": {
+        "phone": "3248160180",
+        "servicePhone": "800455179"
+    },
+    "birthday": "1996-10-06",
+    "ip": "17.86.58.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign remember fly less significant skill student thus. Quite arrive suggest recently street article peace remember.",
+        "bio": "Opportunity technology collection brother woman lose. Feeling over factor fish care increase appear. Travel enter western form every."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
