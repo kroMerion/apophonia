@@ -1,0 +1,25 @@
+{
+    "name": "Misty Cline",
+    "age": 87,
+    "address": {
+        "street": "Kevin Parkways",
+        "city": "West Pamelaside",
+        "state": "Florida",
+        "zip": "56828"
+    },
+    "contact": {
+        "phone": "770-912-5633x4622",
+        "servicePhone": "800918774"
+    },
+    "birthday": "1938-07-12",
+    "ip": "219.194.159.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Team decade side. Thing hotel care difficult politics everything wife. Far whom finish employee level story.\nSouth manager discussion station assume within. Reason rock cause set.",
+        "bio": "Learn report design operation race. Owner coach court wrong white. Statement investment run pressure.\nFuture compare point sign vote real. Plan of another act international."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
