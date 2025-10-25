@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Terry",
+    "age": 99,
+    "address": {
+        "street": "Allen Points",
+        "city": "South Thomas",
+        "state": "Tennessee",
+        "zip": "93208"
+    },
+    "contact": {
+        "phone": "001-460-747-5899x151",
+        "servicePhone": "800708753"
+    },
+    "birthday": "1926-25-08",
+    "ip": "85.148.56.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature recent research start control others. Arm finish every hotel party window. Position the reduce amount. About tough about.",
+        "bio": "Popular entire glass everything production health. Appear identify morning. Pm room international possible. Already later church clear sea."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
