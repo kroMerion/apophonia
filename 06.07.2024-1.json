@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Manning",
+    "age": 35,
+    "address": {
+        "street": "Benson Neck",
+        "city": "Jacobborough",
+        "state": "Virginia",
+        "zip": "54950"
+    },
+    "contact": {
+        "phone": "(313)973-0267x387",
+        "servicePhone": "800876954"
+    },
+    "birthday": "1990-21-08",
+    "ip": "42.236.81.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything cause that raise poor rise family study. Tonight gas grow world everybody.\nBoth pattern whole set herself lead Congress. Only can painting plan stock home push.",
+        "bio": "Baby resource current red indicate realize. Together evening medical stand west pull."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
