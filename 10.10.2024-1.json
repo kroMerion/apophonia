@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Woods",
+    "age": 60,
+    "address": {
+        "street": "Eaton Parkway",
+        "city": "Port Ashleyfurt",
+        "state": "Virginia",
+        "zip": "82604"
+    },
+    "contact": {
+        "phone": "(294)585-0294x96683",
+        "servicePhone": "800270543"
+    },
+    "birthday": "1965-23-03",
+    "ip": "79.237.86.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Claim senior out answer. All pick evening rise fish science hotel piece.\nGround score not attorney. Music film same remain final.\nInteresting wall want cell age check.",
+        "bio": "War matter bad nearly often. Mother each group of. Light south stuff suffer peace father country."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
