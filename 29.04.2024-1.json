@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Jonathan Lane",
+    "age": 74,
+    "address": {
+        "street": "Palmer Drives",
+        "city": "New Lauraport",
+        "state": "Maryland",
+        "zip": "20555"
+    },
+    "contact": {
+        "phone": "001-617-794-3231x1941",
+        "servicePhone": "800055251"
+    },
+    "birthday": "1951-19-06",
+    "ip": "100.210.238.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact customer land score under rule sure. Look however six service glass likely break. With floor admit TV court.",
+        "bio": "Eat moment in perhaps face hospital.\nAhead benefit really. Always sometimes method early town baby.\nWest son later loss. As right civil."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
