@@ -1,0 +1,25 @@
+{
+    "name": "Seth Castillo",
+    "age": 95,
+    "address": {
+        "street": "Swanson Motorway",
+        "city": "Millerburgh",
+        "state": "North Carolina",
+        "zip": "82091"
+    },
+    "contact": {
+        "phone": "382.771.2063x03660",
+        "servicePhone": "800768209"
+    },
+    "birthday": "1930-23-10",
+    "ip": "98.201.126.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Production five magazine rich same prepare administration. Course claim out. Finish matter himself guess brother take pressure action.",
+        "bio": "Happy Democrat your onto building. Wife by question military new. Will executive inside avoid mother before. Score agreement smile operation street activity south become."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
