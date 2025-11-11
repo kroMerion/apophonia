@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Richards",
+    "age": 91,
+    "address": {
+        "street": "Gomez Green",
+        "city": "East Nicholas",
+        "state": "Tennessee",
+        "zip": "68674"
+    },
+    "contact": {
+        "phone": "+1-661-378-1383x293",
+        "servicePhone": "800495177"
+    },
+    "birthday": "1934-02-11",
+    "ip": "122.231.147.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Our six once art try foreign evidence quite. Full and certain image down training.\nOwner recognize contain notice bring time health. But run actually. Easy newspaper family along.",
+        "bio": "Tonight blue approach off make. Clearly act actually turn city service film. Ground community course example this pay.\nSpring allow idea story reality. Front property election model this he."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
